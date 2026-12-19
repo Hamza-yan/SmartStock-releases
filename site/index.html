@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCCARY : gestion de stock pour commerçants</title>
+  <meta name="description" content="OCCARY lit les ventes de votre caisse, prévoit la demande et les ruptures (Ramadan et Aïd compris) et vous dit quoi commander. Bêta pour Windows.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B6B4E'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="contenu">
+      <span class="marque" dir="ltr"><span class="logo" aria-hidden="true"></span>OCCARY</span>
+      <span class="etiquette-beta">BETA</span>
+    </div>
+  </header>
+
+  <main class="contenu">
+    <section class="accueil">
+      <h1 data-t="baseline">Le stock de votre magasin, simplement.</h1>
+      <p class="intro" data-t="intro">OCCARY lit les ventes de votre caisse, prévoit ce qui va manquer et vous dit quoi commander.</p>
+
+      <div class="telecharger" id="telecharger" aria-live="polite">
+        <a class="bouton" id="bouton" href="#" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M3 5.5 10.5 4.5v6.8H3zM11.5 4.4 21 3v8.3h-9.5zM3 12.3h7.5v6.9L3 18.1zM11.5 12.3H21V21l-9.5-1.6z"/></svg>
+          <span data-t="telecharger">Télécharger pour Windows</span>
+        </a>
+        <p class="bouton bouton-off" id="bientot" data-t="bientot" hidden>Bientôt disponible</p>
+        <p class="meta" id="meta" hidden></p>
+        <p class="meta" id="chargement" data-t="chargement">Recherche de la dernière version…</p>
+        <noscript>
+          <p><a class="lien-js" href="https://github.com/Hamza-yan/SmartStock-releases/releases">Télécharger les versions · Download releases · التنزيلات</a></p>
+        </noscript>
+      </div>
+      <p class="beta" data-t="beta">Version bêta, pour Windows. Une version Mac viendra plus tard.</p>
+    </section>
+
+    <section class="points">
+      <article class="carte">
+        <h2 data-t="p1_titre">Il lit vos ventes</h2>
+        <p data-t="p1_texte">OCCARY lit les ventes de votre caisse pour savoir ce qui part.</p>
+      </article>
+      <article class="carte">
+        <h2 data-t="p2_titre">Il prévoit</h2>
+        <p data-t="p2_texte">Il prévoit la demande et les ruptures, en tenant compte du Ramadan et des Aïd.</p>
+      </article>
+      <article class="carte">
+        <h2 data-t="p3_titre">Il propose quoi commander</h2>
+        <p data-t="p3_texte">Il indique quoi commander et à quel fournisseur, puis suit vos commandes et les comptages du rayon.</p>
+      </article>
+      <article class="carte">
+        <h2 data-t="p4_titre">Sur le PC du magasin</h2>
+        <p data-t="p4_texte">L’application fonctionne sur le PC de votre magasin.</p>
+      </article>
+    </section>
+
+    <section class="avertissement">
+      <h2 data-t="avert_titre">Windows affiche un avertissement ?</h2>
+      <p data-t="avert_intro">L’installateur n’est pas encore signé. Windows peut donc afficher « Windows a protégé votre ordinateur » ou « éditeur inconnu ». C’est normal pendant la bêta.</p>
+      <ol>
+        <li data-t="avert_1">Cliquez sur « Informations complémentaires ».</li>
+        <li data-t="avert_2">Cliquez sur « Exécuter quand même ».</li>
+      </ol>
+      <p class="note" data-t="avert_note">N’installez que le fichier téléchargé depuis cette page.</p>
+    </section>
+
+    <section class="config">
+      <h2 data-t="config_titre">Configuration requise</h2>
+      <ul>
+        <li data-t="config_1">Windows 10 ou 11, 64 bits.</li>
+        <li data-t="config_2">Mac : plus tard.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="contenu pied-ligne">
+      <span data-t="pied">© OCCARY 2026</span>
+      <nav class="langues" id="langues" aria-label="Langue / اللغة / Language">
+        <button type="button" data-langue="fr" lang="fr">FR</button>
+        <button type="button" data-langue="ar" lang="ar">ع</button>
+        <button type="button" data-langue="en" lang="en">EN</button>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="textes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

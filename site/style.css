@@ -1,0 +1,71 @@
+/* Palette reprise de l'application (noms ss-… de tailwind.config.js). Polices du système, rien de chargé ailleurs. */
+:root {
+  --fond: #F3F4F1; --carte: #FFFFFF; --bord: #E3E6E1; --trait: #D5DAD4;
+  --encre: #111916; --doux: #5B6560; --pale: #8A938E; --creux: #EEF0EC;
+  --vert: #0B6B4E; --vert-fonce: #08513B; --vert-clair: #E3F1EA; --vert-texte: #0B5A41;
+  --ambre: #E08A1E; --ambre-clair: #FEF3C7; --ambre-texte: #6B3A06;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--fond); color: var(--encre);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", "Segoe UI Arabic", Tahoma, sans-serif;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+main { flex: 1; padding-bottom: 40px; }
+.contenu { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+.entete { background: var(--carte); border-bottom: 1px solid var(--bord); }
+.entete .contenu { display: flex; align-items: center; gap: 12px; height: 60px; }
+.marque { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: .14em; }
+.logo { width: 26px; height: 26px; border-radius: 7px; background: var(--vert); position: relative; }
+.logo::after { content: ""; position: absolute; inset: 7px; border: 3px solid #fff; border-radius: 50%; }
+.etiquette-beta { font-size: 11px; font-weight: 700; letter-spacing: .08em; color: var(--ambre-texte); background: var(--ambre-clair); padding: 2px 8px; border-radius: 999px; }
+
+.accueil { padding: 48px 0 28px; }
+h1 { margin: 0 0 12px; font-size: clamp(28px, 6vw, 44px); line-height: 1.15; letter-spacing: -.01em; }
+.intro { margin: 0 0 28px; max-width: 36em; font-size: clamp(17px, 2.6vw, 20px); color: var(--doux); }
+
+.telecharger { margin-bottom: 14px; }
+.bouton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 0 28px; border-radius: 12px; border: 0; margin: 0;
+  background: var(--vert); color: #fff; font-size: 18px; font-weight: 700; text-decoration: none;
+}
+.bouton:hover { background: var(--vert-fonce); }
+.bouton:focus-visible, .langues button:focus-visible, .lien-js:focus-visible { outline: 3px solid var(--ambre); outline-offset: 3px; }
+.bouton-off { background: var(--creux); color: var(--doux); border: 1px dashed var(--trait); cursor: default; }
+.bouton-off:hover { background: var(--creux); }
+.meta { margin: 10px 0 0; color: var(--doux); font-size: 15px; }
+.lien-js { color: var(--vert-texte); font-weight: 600; }
+.beta { margin: 0; color: var(--pale); font-size: 14px; }
+
+.points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 20px 0 32px; }
+.carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 20px; }
+.carte h2 { margin: 0 0 6px; font-size: 18px; color: var(--vert-texte); }
+.carte p { margin: 0; color: var(--doux); }
+
+.avertissement { background: var(--ambre-clair); border: 1px solid #F0D58A; border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; color: var(--ambre-texte); }
+.avertissement h2 { margin: 0 0 8px; font-size: 19px; }
+.avertissement p { margin: 0 0 10px; }
+.avertissement ol { margin: 0 0 12px; padding-inline-start: 24px; font-weight: 600; }
+.avertissement li { margin-bottom: 4px; }
+.avertissement .note { margin: 0; font-size: 14px; }
+
+.config { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 20px 24px; }
+.config h2 { margin: 0 0 8px; font-size: 18px; }
+.config ul { margin: 0; padding-inline-start: 22px; color: var(--doux); }
+
+.pied { border-top: 1px solid var(--bord); background: var(--carte); color: var(--pale); font-size: 14px; }
+.pied-ligne { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; }
+.langues { display: flex; gap: 4px; }
+.langues button { font: inherit; font-size: 13px; min-width: 36px; height: 30px; padding: 0 8px; border: 1px solid transparent; border-radius: 8px; background: none; color: var(--doux); cursor: pointer; }
+.langues button:hover { background: var(--creux); }
+.langues button[aria-pressed="true"] { border-color: var(--trait); background: var(--creux); color: var(--encre); font-weight: 700; }
+
+@media (max-width: 640px) {
+  .accueil { padding-top: 32px; }
+  .points { grid-template-columns: 1fr; }
+  .bouton { width: 100%; }
+}
