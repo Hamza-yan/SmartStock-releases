@@ -49,8 +49,8 @@ h1 { margin: 0 0 12px; font-size: clamp(28px, 6vw, 44px); line-height: 1.15; let
 .avertissement { background: var(--ambre-clair); border: 1px solid #F0D58A; border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; color: var(--ambre-texte); }
 .avertissement h2 { margin: 0 0 8px; font-size: 19px; }
 .avertissement p { margin: 0 0 10px; }
-.avertissement ol { margin: 0 0 12px; padding-inline-start: 24px; font-weight: 600; }
-.avertissement li { margin-bottom: 4px; }
+.avertissement ol { margin: 0 0 12px; padding-inline-start: 24px; }
+.avertissement li { margin-bottom: 8px; }
 .avertissement .note { margin: 0; font-size: 14px; }
 
 .config { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 20px 24px; }

@@ -13,8 +13,8 @@ La page est statique (HTML, CSS, JS), en français, arabe et anglais, sans trace
 ### Publier une version
 
 1. Créer une **Release** GitHub de ce dépôt (onglet Releases, « Draft a new release »), avec une étiquette de version (par exemple `v0.1.0-beta`).
-2. Y joindre l'installateur `.exe` (le premier fichier `.exe` joint est celui que la page propose).
-3. Publier. La page trouve la dernière version toute seule (lien, numéro, date, taille) : rien d'autre à modifier. Tant qu'il n'y a aucune release, elle affiche « Bientôt disponible ».
+2. Y joindre l'installateur `.exe` (la page propose le `.exe` dont le nom contient « setup », sinon le premier).
+3. Publier. La page trouve la dernière version toute seule (lien, numéro, date, taille) : rien d'autre à modifier. Tant qu'il n'y a aucune release avec un `.exe`, elle affiche « Bientôt disponible » ; si GitHub ne répond pas, elle propose un bouton vers la page des versions. Les pré-versions sont acceptées, pas les brouillons.
 
 ### Vérifier avant de publier le site
 
